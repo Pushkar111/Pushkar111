@@ -1,24 +1,44 @@
 <!-- ═══════════════════════════════════════════════════════════════════════════
-     PUSHKAR MODI — GITHUB PROFILE README
+     PUSHKAR MODI : GITHUB PROFILE README
      Professional profile | Updated December 2026
      github.com/Pushkar111
 ════════════════════════════════════════════════════════════════════════════ -->
 
-<!-- ████████████████████  HEADER WAVE BANNER  ████████████████████ -->
-<div align="center">
+# Pushkar Modi
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:a855f7&height=220&section=header&text=Hey,%20I'm%20Pushkar%20%F0%9F%91%8B&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20Intern%20%40%20York%20IE%20%C2%B7%20Full-Stack%20AI&descSize=18&descAlignY=62&animation=fadeIn" />
+**Software Engineer Intern at York IE**
 
-</div>
+Full-stack engineering · AI agents · Cloud systems  
+B.E. Information Technology · Semester 8 · Class of 2027
 
-<!-- ████████████████████  TYPING SVG  ████████████████████ -->
-<div align="center">
+[LinkedIn](https://www.linkedin.com/in/pushkarmodi111/) · [Portfolio](https://pushkar111.github.io/)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+Engineering;AI+Agents+%26+Developer+Tooling;React+%C2%B7+TypeScript+%C2%B7+Python;AWS+%C2%B7+Distributed+Systems;B.E.+IT+%C2%B7+Class+of+2027)](https://git.io/typing-svg)
+## About me
 
-</div>
+I’m a software engineer intern at **York IE**, focused on full-stack engineering, cloud-native systems, and AI-assisted software development. I enjoy building reliable applications, understanding the systems beneath the abstractions, and turning ideas into working software.
 
-<br/>
+### Education
+
+- **B.E. in Information Technology**, Government Engineering College, Gandhinagar (Gujarat Technological University). Semester 8 · Expected graduation: May 2027.
+- **Visiting student, IIT Gandhinagar**, Semester 6 (January to May 2026). Studied computer science coursework, including database systems.
+
+### Engineering focus
+
+- Full-stack applications with React, TypeScript, Node.js, and Python.
+- Backend services, REST APIs, relational and document databases, and event-driven architectures on AWS.
+- Agentic AI workflows, AI-assisted development, and developer tooling.
+
+### Selected engineering work
+
+- **York IE:** Contributing to production software as part of the engineering team, including cloud-based application workflows and developer tooling.
+- **GateGuard (IIT Gandhinagar coursework):** Campus gate system with a custom B+ tree storage engine, ACID transactions, write-ahead logging, and crash recovery.
+- **DSA Engine:** Data structures implemented from scratch in C.
+
+---
+
+<!-- ████████████████████  GITHUB STATS : DARK/LIGHT MODE AWARE  ████████████████████ -->
+
+## 📊 &nbsp; GitHub Stats
 
 <!-- ████████████████████  PROFILE VIEWS + FOLLOWERS  ████████████████████ -->
 <div align="center">
@@ -31,34 +51,6 @@
 
 </div>
 
----
-
-## About me
-
-I’m a software engineer intern at **York IE**, focused on full-stack engineering, cloud-native systems, and AI-assisted software development. I enjoy building reliable applications, understanding the systems beneath the abstractions, and turning ideas into working software.
-
-### Education
-
-- **B.E. in Information Technology** — Government Engineering College, Gandhinagar (Gujarat Technological University). Semester 8 · Expected graduation: May 2027.
-- **Visiting student, IIT Gandhinagar** — Semester 6 (January–May 2026). Studied computer science coursework, including database systems.
-
-### Engineering focus
-
-- Full-stack applications with React, TypeScript, Node.js, and Python.
-- Backend services, REST APIs, relational and document databases, and event-driven architectures on AWS.
-- Agentic AI workflows, AI-assisted development, and developer tooling.
-
-### Selected engineering work
-
-- **York IE** — Contributing to production software as part of the engineering team, including cloud-based application workflows and developer tooling.
-- **GateGuard (IIT Gandhinagar coursework)** — Campus gate system with a custom B+ tree storage engine, ACID transactions, write-ahead logging, and crash recovery.
-- **DSA Engine** — Data structures implemented from scratch in C.
-
----
-
-<!-- ████████████████████  GITHUB STATS — DARK/LIGHT MODE AWARE  ████████████████████ -->
-
-## 📊 &nbsp; GitHub Stats
 
 <div align="center">
 
@@ -89,7 +81,7 @@ I’m a software engineer intern at **York IE**, focused on full-stack engineeri
 
 ---
 
-<!-- ████████████████████  🔥 ISOMETRIC 3D CALENDAR — THE SHOWSTOPPER  ████████████████████ -->
+<!-- ████████████████████  🔥 ISOMETRIC 3D CALENDAR : THE SHOWSTOPPER  ████████████████████ -->
 
 ## 🗓️ &nbsp; Isometric 3D Contribution Calendar
 
@@ -288,16 +280,16 @@ I’m a software engineer intern at **York IE**, focused on full-stack engineeri
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║  🏆  ACID TRANSACTIONS FROM SCRATCH — IIT Gandhinagar CS432 ║
+║  🏆  ACID TRANSACTIONS FROM SCRATCH : IIT Gandhinagar CS432 ║
 ╠══════════════════════════════════════════════════════════════╣
 ║                                                              ║
 ║  Built a complete Write-Ahead Log (WAL) engine in Python    ║
 ║  on top of a custom order-4 B+ Tree database:               ║
 ║                                                              ║
-║  ✅ Atomicity   — LIFO Undo Stack rollback                  ║
-║  ✅ Consistency — B+ Tree invariant checker (10 tables)     ║
-║  ✅ Isolation   — SELECT FOR UPDATE row-level locking       ║
-║  ✅ Durability  — fsync'd WAL + REDO crash recovery         ║
+║  ✅ Atomicity   : LIFO Undo Stack rollback                  ║
+║  ✅ Consistency : B+ Tree invariant checker (10 tables)     ║
+║  ✅ Isolation   : SELECT FOR UPDATE row-level locking       ║
+║  ✅ Durability  : fsync'd WAL + REDO crash recovery         ║
 ║                                                              ║
 ║  Race condition proof:  50 threads → 1 winner, 49 rejected  ║
 ║  Status counts:  { "201": 1, "400": 49 }  invariant_ok: ✅  ║
@@ -327,15 +319,3 @@ I’m a software engineer intern at **York IE**, focused on full-stack engineeri
 
 </div>
 
-
----
-
-<!-- ████████████████████  FOOTER WAVE  ████████████████████ -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6e40c9,100:0d1117&height=120&section=footer&animation=fadeIn" />
-
-</div>
-
-<!-- Made with 🔥 by Pushkar Modi | github.com/Pushkar111 -->
