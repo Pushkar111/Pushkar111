@@ -150,22 +150,6 @@ I’m a software engineer intern at **York IE**, focused on full-stack engineeri
 
 ---
 
-<!-- ████████████████████  TROPHIES  ████████████████████ -->
-
-## 🏆 &nbsp; GitHub Trophies
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pushkar111/Pushkar111/main/metrics.plugin.achievements.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pushkar111/Pushkar111/main/metrics.plugin.achievements.svg" />
-  <img src="https://raw.githubusercontent.com/Pushkar111/Pushkar111/main/metrics.plugin.achievements.svg" alt="GitHub Achievements" width="100%" />
-</picture>
-
-</div>
-
----
-
 <!-- ████████████████████  TECH STACK  ████████████████████ -->
 
 ## 🛠️ &nbsp; Tech Stack & Tools
