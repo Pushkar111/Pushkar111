@@ -11,7 +11,7 @@
 Full-stack engineering · AI agents · Cloud systems  
 B.E. Information Technology · Semester 8 · Class of 2027
 
-[LinkedIn](https://www.linkedin.com/in/pushkarmodi111/) · [Portfolio](https://pushkar111.github.io/)
+[LinkedIn](https://www.linkedin.com/in/pushkarmodi111/) · [Portfolio](https://pushkarmodi.netlify.app/)
 
 ## About me
 
@@ -311,7 +311,7 @@ I’m a software engineer intern at **York IE**, focused on full-stack engineeri
 &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-Pushkar111-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pushkar111)
 &nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-a855f7?style=for-the-badge&logo=vercel&logoColor=white)](https://pushkar111.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-a855f7?style=for-the-badge&logo=vercel&logoColor=white)](https://pushkarmodi.netlify.app/)
 
 <br/>
 
